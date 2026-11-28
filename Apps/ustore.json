@@ -20,6 +20,6 @@
             "desc": "A port of Xyric for gammaOS that features some better coding practices than @cat_Eatcat's older port.",
             "platform": "gammaOS",
             "download": "https://www.project-delta-scratch.github.io/gammaOS/Apps/Apps__xyric.app.sprite3"
-        },
+        }
     }
 }
