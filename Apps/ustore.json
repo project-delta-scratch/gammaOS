@@ -4,22 +4,22 @@
         "Cat!": {
             "desc": "Do what you expect it just a cat\n This is an updated version of the original by matthewhjaynichol using the gammaOS 3 UI and some minor coding improvements.",
             "platform": "gammaOS",
-            "download": "https://www.project-delta-scratch.github.io/gammaOS/Apps/Apps__Cat.app.sprite3"
+            "download": "https://project-delta-scratch.github.io/gammaOS/Apps/Apps__Cat.app.sprite3"
         },
         "Fun Fact App": {
             "desc": "Did you ever want to know random facts about project delta? No? Well too bad! With this, you can learn random bits of delta trivia!",
             "platform": "gammaOS",
-            "download": "https://www.project-delta-scratch.github.io/gammaOS/Apps/Apps__FunFact.app.sprite3"
+            "download": "https://project-delta-scratch.github.io/gammaOS/Apps/Apps__FunFact.app.sprite3"
         },
         "Pi Calculator": {
             "desc": "Pi Calculator that shows one digit of Pi every second, goes for about 50 minutes",
             "platform": "gammaOS",
-            "download": "https://www.project-delta-scratch.github.io/gammaOS/Apps/Apps__PiCalc.app.sprite3"
+            "download": "https://project-delta-scratch.github.io/gammaOS/Apps/Apps__PiCalc.app.sprite3"
         },
         "Xyric": {
             "desc": "A port of Xyric for gammaOS that features some better coding practices than @cat_Eatcat's older port.",
             "platform": "gammaOS",
-            "download": "https://www.project-delta-scratch.github.io/gammaOS/Apps/Apps__xyric.app.sprite3"
+            "download": "https://project-delta-scratch.github.io/gammaOS/Apps/Apps__xyric.app.sprite3"
         }
     }
 }
